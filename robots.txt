@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://journey-of-hearts.com/sitemap.xml
+Sitemap: https://about.journey-of-hearts.com/sitemap.xml
